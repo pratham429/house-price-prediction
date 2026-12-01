@@ -1,0 +1,12 @@
+House Price Prediction — Model Evaluation Report
+==================================================
+
+Linear Regression
+  RMSE: 34,084.63
+  R2 Score: 0.9385
+
+Random Forest
+  RMSE: 46,085.40
+  R2 Score: 0.8875
+
+Best model by RMSE: Linear Regression
